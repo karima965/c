@@ -1,0 +1,137 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(30, 38%, 92%);
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+}
+
+.card {
+    width: 700px;
+    height: 475px;
+    overflow: hidden;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+}
+
+.content-card {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+@media(max-width:767px) {
+    .card {
+        width: calc(100% - 40px);
+        height: auto;
+    }
+
+    .content-card {
+        flex-direction: column;
+    }
+}
+
+.card .image {
+    width: 375px;
+
+    overflow: hidden;
+    outline: 5px solid hsl(30, 38%, 92%);
+}
+
+.card .image .mobile {
+    display: none;
+}
+
+.card .image img {
+    max-width: 100%;
+}
+
+@media(max-width:767px) {
+    .card .image .mobile {
+        display: block;
+    }
+
+    .card .image .desktop {
+        display: none;
+    }
+}
+
+.card .text {
+    flex: 1;
+    padding: 25px;
+    background-color: hsl(0, 0%, 100%);
+}
+
+.card .text .name {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    color: hsl(228, 12%, 48%);
+    font-family: 'Montserrat';
+}
+
+.card .text h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: hsl(212, 21%, 14%);
+    font-weight: bolder;
+    line-height: 1;
+    font-family: 'Fraunces', serif;
+}
+
+.card .text h1+p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: hsl(228, 12%, 48%);
+    line-height: 1.8;
+    font-family: 'Montserrat';
+}
+
+.card .text .price {
+    margin-bottom: 20px;
+    display: flex;
+
+    align-items: center;
+}
+
+.card .text .price span:first-child {
+    color: hsl(158, 36%, 37%);
+    font-weight: 700;
+    font-size: 32px;
+    font-family: 'Montserrat';
+}
+
+.card .text .price span:last-child {
+    color: hsl(228, 12%, 48%);
+    font-weight: 500;
+    font-size: 14px;
+    text-decoration: line-through;
+    margin-left: 30px;
+    font-family: 'Montserrat';
+}
+
+.card .text button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: hsl(158, 36%, 37%);
+    color: hsl(0, 0%, 100%);
+    font-family: 'Montserrat';
+    padding: 15px;
+    border-radius: 10px;
+    width: 100%;
+    font-weight: 700;
+    font-size: 18px;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+}
